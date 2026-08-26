@@ -1,0 +1,6 @@
+{
+  "name": "Pyrex Spinna — Beat Storm",
+  "description": "A premium music marketplace for high-quality trap and drill beats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
